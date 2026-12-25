@@ -2,11 +2,11 @@
   "articles": {},
   "collection_policy": "本文非保存・公開構造指標とスキ数のみ",
   "last_run": {
-    "checked": 24,
-    "discovered": 24,
+    "checked": 23,
+    "discovered": 23,
     "successful": 0
   },
   "source": "note公式『今日の注目記事』RSS",
-  "updated_at": "2026-12-24T23:00:11.959821Z",
+  "updated_at": "2026-12-25T22:59:35.134431Z",
   "version": 1
 }
